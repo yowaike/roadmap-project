@@ -1,0 +1,78 @@
+/* Общий контейнер */
+.status-controls {
+  margin-top: 35px;
+  padding: 22px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Блок текущего статуса */
+.status-current {
+  margin-bottom: 22px;
+}
+
+.status-label {
+  font-size: 15px;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 4px;
+}
+
+.current-status {
+  font-size: 17px;
+  font-weight: 600;
+  color: #444;
+  background: #f8efee;
+  padding: 10px 16px;
+  border-radius: 12px;
+  width: fit-content;
+}
+
+/* Заголовок "Изменить на" */
+.options-label {
+  margin-bottom: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #555;
+}
+
+/* Контейнер кнопок */
+.status-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+/* Кнопка статуса */
+.status-btn {
+  padding: 10px 20px;
+  border-radius: 20px;
+  background: #fff;
+  border: 1px solid #eed4d0;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.25s ease;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+  color: #444;
+}
+
+/* Наведение */
+.status-btn:hover {
+  background: #f4e2df;
+}
+
+/* Активная кнопка */
+.status-btn.active {
+  background: #eab6ad;
+  color: white !important;
+  border-color: #eab6ad;
+  box-shadow: 0 4px 20px rgba(234, 182, 173, 0.45);
+}
+
+/* Иконка */
+.status-icon {
+  margin-right: 6px;
+  opacity: 0;
+}

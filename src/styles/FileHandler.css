@@ -1,0 +1,24 @@
+.file-actions {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.file-btn {
+  background: white;
+  border: 1px solid var(--soft-border);
+  padding: 14px 24px;
+  border-radius: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 18px 40px rgba(246,215,209,0.25);
+  transition: 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.file-btn:hover {
+  transform: translateY(-4px);
+}

@@ -1,0 +1,107 @@
+/* общий контейнер страницы темы */
+.topic-detail {
+    background: var(--card);
+    padding: 28px;
+    border-radius: 20px;
+    border: 1px solid var(--soft-border);
+    box-shadow: 0 16px 40px var(--shadow);
+    max-width: 900px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px; 
+    align-items: flex-start;
+}
+
+/* заголовок */
+.topic-detail h2,
+.topic-detail h3,
+.topic-detail h4 {
+    margin-bottom: 10px;
+}
+
+/* текст */
+.topic-detail p {
+    margin: 6px 0 14px 0;
+    line-height: 1.45;
+}
+
+/* индивидуальные секции */
+.topic-section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px; 
+}
+/* статус*/
+.status-controls {
+    padding: 22px 26px;
+    margin-bottom: 18px;
+}
+
+/* отступы для ресурсов */
+
+.resource-list {
+    margin-top: 4px;
+}
+
+.resource-list a {
+    margin-top: 6px;
+}
+
+/* отступ перед кнопкой "открыть подробности" */
+
+.detail-btn-wrapper {
+    margin-top: 10px; 
+}
+
+/* планирование */
+
+.planning-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 12px; 
+}
+
+.date-input {
+    margin-top: 4px;
+}
+
+/* заметки */
+
+.note-buttons {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    margin-bottom: 10px; 
+}
+
+/* текстовое поле */
+.notes-textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 14px 16px;
+
+    background: #fff;
+    border: 2px solid #f5d7d7;
+    border-radius: 18px;
+
+    font-size: 15px;
+    line-height: 1.5;
+    font-family: 'Poppins', sans-serif;
+    color: #4a3d3d;
+
+    resize: vertical;
+    outline: none;
+
+    box-shadow: 0 4px 15px rgba(255, 182, 193, 0.18);
+    transition: 0.25s ease;
+}
+
+.notes-textarea:focus {
+    border-color: #f2bcbc;
+    box-shadow: 0 6px 18px rgba(255, 182, 193, 0.28);
+    background: #fff9f9;
+}

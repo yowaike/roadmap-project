@@ -1,0 +1,151 @@
+/* общая карточка */
+.roadmap-item {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid rgba(240, 221, 218, 0.9);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+  min-height: 280px;
+  box-shadow: 0 10px 30px rgba(34,34,34,0.04);
+  position: relative;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+  cursor: pointer;
+}
+
+/* hover */
+.roadmap-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(34,34,34,0.06);
+}
+
+/* Контент  */
+.item-content {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Заголовок и статус */
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 12px;
+}
+
+.item-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+  margin: 0;
+  line-height: 1.2;
+  max-width: 72%;
+}
+
+/* бейдж статуса */
+.status-badge {
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+/* описание */
+.item-description {
+  margin: 6px 0 0 0;
+  color: #4c4443;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ресурсы */
+.item-links {
+  margin-top: 6px;
+}
+
+.links-container {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.link-item {
+  color: #6f4a6a; 
+  text-decoration: underline;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.more-links {
+  color: #8b8080;
+  font-size: 13px;
+  align-self: center;
+}
+
+/* заметки */
+.item-notes-preview {
+  margin-top: 8px;
+}
+
+.notes-label {
+  font-size: 13px;
+  color: #7a6f6d;
+  font-weight: 600;
+}
+
+.notes-text {
+  margin-top: 6px;
+  color: #4c4443;
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+
+/* Футер: кнопка внизу слева */
+.item-footer {
+  margin-top: 12px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+}
+
+/* кнопка подробностей */
+.item-details-btn {
+  background: #fff;
+  border: 1px solid #f1e0de;
+  padding: 10px 18px;
+  border-radius: 18px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #4a3d3d;
+  cursor: pointer;
+  box-shadow: 0 14px 36px rgba(234,182,173,0.06);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+.item-details-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 46px rgba(234,182,173,0.12);
+  background: #fbf5f4;
+}
+
+/* адаптив*/
+@media (max-width: 900px) {
+  .roadmap-item {
+    min-height: 230px;
+  }
+  .item-title {
+    font-size: 16px;
+  }
+  .item-details-btn {
+    padding: 9px 14px;
+    font-size: 14px;
+  }
+}

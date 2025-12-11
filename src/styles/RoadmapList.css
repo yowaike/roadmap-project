@@ -1,0 +1,93 @@
+.roadmap-header {
+  margin-top: 40px;
+}
+
+.roadmap-header h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.roadmap-description {
+  margin-top: 4px;
+  color: var(--muted);
+}
+
+.roadmap-stats {
+  margin-top: 10px;
+  display: flex;
+  gap: 18px;
+  color: var(--muted);
+}
+
+/* стрелочная сетка */
+.roadmap-grid {
+  margin-top: 35px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+/* фильтры списка */
+.filter-buttons {
+  margin: 25px 0 10px;
+  display: flex;
+  gap: 12px;
+}
+
+.filter-btn {
+  padding: 8px 20px;
+  border-radius: 14px;
+  border: 1px solid #eab6ad;
+  background: #fff;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+  transition: 0.25s;
+  color: #5a4a4a;
+}
+
+.filter-btn:hover {
+  background: #f6d7d1;
+}
+
+.filter-btn.active {
+  background: #eab6ad;
+  color: white;
+  border-color: #eab6ad;
+  box-shadow: 0 2px 8px rgba(234, 182, 173, 0.4);
+}
+/* крупные округлые кнопки */
+.filter-buttons {
+  margin: 22px 0;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 12px 20px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid #f1e9e7;
+  color: #2d2d2d;
+  font-weight: 600;
+  box-shadow: 0 16px 36px rgba(234,182,173,0.06);
+}
+
+.filter-btn.active {
+  background: var(--accent-strong);
+  color: #fff;
+  border-color: var(--accent-strong);
+  box-shadow: 0 22px 48px rgba(178,138,134,0.12);
+}
+/* пространство вокруг списка и карточек */
+.roadmap-container {
+  padding-top: 18px;
+  padding-bottom: 40px;
+}
+
+/* чуть больше внутренних отступов у карточек */
+.roadmap-item {
+  padding: 22px;
+  min-height: 190px;
+}

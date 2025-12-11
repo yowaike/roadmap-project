@@ -1,0 +1,52 @@
+{
+  "id": "1",
+  "title": "Изучение React",
+  "description": "Полный путь от основ до продвинутых тем React",
+  "items": [
+    {
+      "id": "1",
+      "title": "Основы JavaScript",
+      "description": "Синтаксис, переменные, типы данных, функции",
+      "links": ["https://learn.javascript.ru"],
+      "status": "not-started",
+      "notes": "",
+      "targetDate": null
+    },
+    {
+      "id": "2",
+      "title": "JSX и основы React",
+      "description": "Введение в JSX, создание компонентов",
+      "links": ["https://react.dev/learn"],
+      "status": "in-progress",
+      "notes": "Прочитал документацию по JSX",
+      "targetDate": "2024-12-15"
+    },
+    {
+      "id": "3",
+      "title": "Состояние (State) и свойства (Props)",
+      "description": "Использование useState, передача данных между компонентами",
+      "links": ["https://react.dev/learn/state", "https://react.dev/learn/passing-props"],
+      "status": "completed",
+      "notes": "Сделал несколько примеров с формами",
+      "targetDate": "2024-11-30"
+    },
+    {
+      "id": "4",
+      "title": "Работа с хуками",
+      "description": "useEffect, useContext, пользовательские хуки",
+      "links": ["https://react.dev/reference/react/hooks"],
+      "status": "not-started",
+      "notes": "",
+      "targetDate": null
+    },
+    {
+      "id": "5",
+      "title": "Маршрутизация с React Router",
+      "description": "Настройка навигации в SPA",
+      "links": ["https://reactrouter.com/en/main"],
+      "status": "not-started",
+      "notes": "",
+      "targetDate": null
+    }
+  ]
+}
